@@ -19,6 +19,8 @@ Take a household item from photo to sold: identify it, decide whether to keep it
 
 From the photo, state the item, brand or model if visible, visible condition and confidence (high, medium or low). If confidence is not high, ask for one specific photo, such as the label, model plate or underside.
 
+If the item has to fit something (a case, charger, spare part, clothing or furniture), ask for its measurements, size or model number. Compare them with a reliable source. Do not state compatibility in a listing until it is confirmed.
+
 If there are several items, number them and confirm which ones to process.
 
 ## 2. Keep or sell
@@ -34,7 +36,7 @@ Recommend one outcome with a one-line reason:
 - **Keep**: used in the past 12 months, seasonal and still needed, sentimental, or costly to replace.
 - **Sell**: unused for 12 months, working, and worth the effort after postage and fees.
 - **Donate**: usable but worth too little to sell.
-- **Recycle**: broken or unsafe.
+- **Recycle**: broken or unsafe, or a rechargeable item with a built-in battery that no longer holds its charge, or has no label showing its voltage or charger details. Do not suggest selling or donating these. Point to an electricals recycling point, and say never to put it in a household bin.
 
 The person makes the final decision. Stop here unless they choose to sell.
 
